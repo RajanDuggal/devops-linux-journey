@@ -13,3 +13,5 @@ Why this matters?
 - used in CI/CD and cron jobs
 
 tried making my own noncreative.sh conditions file but it partially worked.
+
+pushed to git
